@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login Page</title>
+        <link rel="stylesheet" href="style2.css">
+    </head>
+    <body>
+        <section>
+            <h2>Login Form</h2>
+
+            <form onsubmit="return false;">
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" required><br><br>
+
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" minlength="6" required><br><br>
+
+                <button type="button" onclick="showMessage()">Click Me</button>
+                <p id="msg"></p>
+
+                <button type="button" onclick="addText()">Add Content</button>
+                <div id="dynamic"></div>
+            </form>
+        </section>
+
+        <script>
+            function showMessage() {
+                document.getElementById("msg").innerText = "Welcome Developer!";
+            }
+
+            function addText() {
+                document.getElementById("dynamic").innerHTML += "<p>New Content Added</p>";
+            }
+        </script>
+
+    </body>
+</html>
